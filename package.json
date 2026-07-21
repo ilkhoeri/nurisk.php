@@ -4,10 +4,7 @@
     "type": "module",
     "scripts": {
         "build": "vite build",
-        "dev": "vite",
-        "manual:pdf": "node scripts/markdown-to-pdf.js",
-        "manual:html": "node scripts/markdown-to-html.js",
-        "manual:build": "npm run manual:pdf && npm run manual:html"
+        "dev": "vite"
     },
     "devDependencies": {
         "@tailwindcss/forms": "^0.5.2",
@@ -15,12 +12,8 @@
         "alpinejs": "^3.4.2",
         "autoprefixer": "^10.4.2",
         "axios": "^1.11.0",
-        "canvas": "^3.2.3",
         "concurrently": "^9.0.1",
-        "html2pdf.js": "^0.14.0",
         "laravel-vite-plugin": "^2.0.0",
-        "markdown-to-html": "^0.0.13",
-        "pdfkit": "^0.19.1",
         "postcss": "^8.4.31",
         "tailwindcss": "^3.1.0",
         "vite": "^7.0.7"
